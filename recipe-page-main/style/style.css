@@ -1,0 +1,174 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-text-color : #5f5e5a;
+    --main-title-color : #7c432f;
+    --main-font-size : 0.9rem;
+}
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 50px;
+
+    background-color: #f3e5d8;
+}
+
+.container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+
+    width: 480px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 15px;
+
+    background-color: white;
+}
+
+.header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+
+    width: 100%;
+}
+
+.header img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    margin-bottom: 10px;
+
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #3b3938;
+}
+
+.header p {
+    font-size: var(--main-font-size);
+    color : var(--main-text-color);
+}
+
+.menu {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+
+    width: 100%;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    background-color: #fff7fc;
+}
+
+.menu-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--main-title-color);
+    margin-bottom: 8px;
+}
+
+.menu ul {
+    margin-left: 20px;
+}
+
+.menu-item {
+    font-size: var(--main-font-size);
+   color: var(--main-text-color);
+   margin: 4px 0;
+}
+
+.menu-item span {
+    font-weight: 700;
+}
+
+/* section */
+.section {
+    margin: 10px 0;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    color: var(--main-title-color);
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    font-size: var(--main-font-size);
+    color: var(--main-text-color);
+}
+
+.section-body {
+    margin-left: 20px;
+}
+
+.section-item {
+    font-size: var(--main-font-size);
+    color: var(--main-text-color);
+    margin: 4px 0;
+    line-height: 1.4;
+}
+
+.section-item::marker {
+    color: var(--main-title-color);
+    font-weight: 700;
+}
+
+.section-item span {
+    font-weight: 700;
+}
+
+.list-style-demacial {
+    list-style: decimal;
+}
+
+.section-table {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+
+    margin-top: 12px;
+}
+
+.section-table-content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    border-bottom: solid 1px rgb(219, 219, 219);
+    padding: 8px 12px;
+    color: var(--main-text-color);
+}
+
+.red-color {
+    color: var(--main-title-color);
+}
+
+.section-table-content div {
+    width: 50%;
+}
+
+@media (max-width : 480px) {
+
+    .page {
+        padding: 0;
+     }
+    .container { 
+        width: 100%;
+    }
+}
